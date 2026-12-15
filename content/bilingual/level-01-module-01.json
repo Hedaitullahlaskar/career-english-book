@@ -1,0 +1,282 @@
+{
+  "source_blob": "47cc09a9e5f33c0f92526dc49d4ed76ae07d121b",
+  "module_id": "CE-L01-M01",
+  "scope": "Key lesson explanation and complete model dialogue translations; supplementary draft, not full manuscript translation.",
+  "lessons": [
+    {
+      "lesson_id": "CE-L01-M01-L01",
+      "title": "Understanding What \"Professional\" Means at Work",
+      "bengali_explanation": "পেশাদার আচরণের তিনটি ভিত্তি হলো সময়নিষ্ঠা, মনোযোগ দিয়ে শোনা এবং সম্মানজনক ভাষা। That makes sense. দিয়ে বোঝার কথা জানানো যায়; I'll keep that in mind. দিয়ে পরামর্শ মনে রাখার প্রতিশ্রুতি দেওয়া যায়।",
+      "dialogue": [
+        {
+          "speaker": "Chowdhury:",
+          "english": "Hi Arif, this is Sadia from HR -- congratulations again on the offer! I just wanted to have a short chat before your first day.",
+          "bengali": "হ্যালো আরিফ, আমি মানবসম্পদ বিভাগ থেকে সাদিয়া বলছি। চাকরির প্রস্তাব পাওয়ার জন্য আবারও অভিনন্দন! তোমার প্রথম কর্মদিবসের আগে একটু কথা বলতে চেয়েছিলাম।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Thank you so much! I'm really looking forward to it.",
+          "bengali": "অনেক ধন্যবাদ! আমি সত্যিই কাজ শুরু করার অপেক্ষায় আছি।"
+        },
+        {
+          "speaker": "Chowdhury:",
+          "english": "Wonderful. Before you start, I just want to explain what \"being professional\" means here at the company -- it's simple, but it matters a lot.",
+          "bengali": "চমৎকার। কাজ শুরু করার আগে এখানে পেশাদার আচরণ বলতে কী বোঝায়, তা বুঝিয়ে দিতে চাই। বিষয়টি সহজ, কিন্তু খুব গুরুত্বপূর্ণ।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Of course, I'd like to know.",
+          "bengali": "অবশ্যই, আমি জানতে চাই।"
+        },
+        {
+          "speaker": "Chowdhury:",
+          "english": "Mainly three things: be on time, listen carefully when someone explains something, and always speak to people -- colleagues and guests -- with respect.",
+          "bengali": "মূলত তিনটি বিষয়: সময়মতো আসবে, কেউ কিছু বুঝিয়ে দিলে মন দিয়ে শুনবে এবং সহকর্মী ও অতিথিদের সঙ্গে সব সময় সম্মান দিয়ে কথা বলবে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "That makes sense. So punctuality, listening, and respect.",
+          "bengali": "বুঝতে পেরেছি। অর্থাৎ সময়নিষ্ঠা, মন দিয়ে শোনা ও সম্মান।"
+        },
+        {
+          "speaker": "Chowdhury:",
+          "english": "Exactly. If you keep those three in mind, you'll already be seen as a professional, even on day one.",
+          "bengali": "ঠিক তাই। এই তিনটি বিষয় মনে রাখলে প্রথম দিন থেকেই সবাই তোমাকে পেশাদার হিসেবে দেখবে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Thank you, I'll keep that in mind.",
+          "bengali": "ধন্যবাদ, আমি কথাটা মনে রাখব।"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "lesson_id": "CE-L01-M01-L02",
+      "title": "Talking About Your Background and Experience",
+      "bengali_explanation": "সমাপ্ত অতীতের ঘটনা বলতে past simple ব্যবহার করুন: I worked at a small hotel. নির্দিষ্ট অতীত সময় উল্লেখ না করে অভিজ্ঞতা বলতে present perfect ব্যবহার করুন: I've handled complaints before. Since দিয়ে শুরুর সময় বোঝায়।",
+      "dialogue": [
+        {
+          "speaker": "Hasan:",
+          "english": "Mind if I sit here? I don't think we've met -- I'm Hasan, from the Operations team.",
+          "bengali": "আমি কি এখানে বসতে পারি? মনে হয় আমাদের আগে পরিচয় হয়নি। আমি অপারেশনস বিভাগের হাসান।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Not at all, please. I'm Arif -- I'm starting properly on Monday.",
+          "bengali": "অবশ্যই, বসুন। আমি আরিফ। সোমবার থেকে নিয়মিত কাজ শুরু করছি।"
+        },
+        {
+          "speaker": "Hasan:",
+          "english": "Nice to meet you, Arif. So, what's your background?",
+          "bengali": "পরিচয় হয়ে ভালো লাগল, আরিফ। তোমার পড়াশোনা ও কাজের অভিজ্ঞতা কী?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I studied hospitality management, and I worked at a small hotel for about a year after that.",
+          "bengali": "আমি হসপিটালিটি ম্যানেজমেন্ট পড়েছি এবং তারপর প্রায় এক বছর একটি ছোট হোটেলে কাজ করেছি।"
+        },
+        {
+          "speaker": "Hasan:",
+          "english": "Oh, nice. What made you move into this kind of role?",
+          "bengali": "বাহ, ভালো তো। এই ধরনের কাজে আসতে তোমাকে কী অনুপ্রাণিত করল?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Honestly, I've been interested in customer-facing work since college -- I just wanted to try it somewhere bigger.",
+          "bengali": "সত্যি বলতে, কলেজজীবন থেকেই গ্রাহকদের সঙ্গে সরাসরি কাজ করার প্রতি আমার আগ্রহ রয়েছে। আরও বড় প্রতিষ্ঠানে কাজটি করে দেখতে চেয়েছিলাম।"
+        },
+        {
+          "speaker": "Hasan:",
+          "english": "That makes sense. Have you handled difficult customers before?",
+          "bengali": "বুঝলাম। আগে কি কঠিন স্বভাবের গ্রাহকদের সামলেছ?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Yes, I've handled a few tricky situations before, mostly guests with complaints about bookings.",
+          "bengali": "হ্যাঁ, আগে কয়েকটি কঠিন পরিস্থিতি সামলেছি, মূলত বুকিং নিয়ে অভিযোগ করা অতিথিদের।"
+        },
+        {
+          "speaker": "Hasan:",
+          "english": "Good -- that'll definitely come in handy here too.",
+          "bengali": "ভালো, এই অভিজ্ঞতা এখানেও অবশ্যই কাজে লাগবে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Thanks. I'm looking forward to learning how things work on this team.",
+          "bengali": "ধন্যবাদ। এই দলের কাজের পদ্ধতি শেখার অপেক্ষায় আছি।"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "lesson_id": "CE-L01-M01-L03",
+      "title": "Introducing Yourself Professionally",
+      "bengali_explanation": "CF-0002: প্রথমে নাম, তারপর পড়াশোনা বা কাজের পটভূমি ও দল, শেষে ইতিবাচক বক্তব্য। সহকর্মীর কাছে Hi, I'm... এবং ঊর্ধ্বতন কর্মকর্তার কাছে Good morning, my name is... উপযুক্ত হতে পারে।",
+      "dialogue": [
+        {
+          "speaker": "Hasan:",
+          "english": "Hey everyone, this is Arif -- he's joining us properly on Monday. Arif, want to introduce yourself?",
+          "bengali": "সবাই শোনো, এ হচ্ছে আরিফ। সোমবার থেকে আমাদের সঙ্গে নিয়মিত কাজ শুরু করবে। আরিফ, নিজের পরিচয় দেবে?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Sure! Hi, I'm Arif. I studied hospitality management, and I'll be part of the front-office team.",
+          "bengali": "অবশ্যই! হ্যালো, আমি আরিফ। হসপিটালিটি ম্যানেজমেন্ট পড়েছি এবং ফ্রন্ট অফিস দলে কাজ করব।"
+        },
+        {
+          "speaker": "Hasan:",
+          "english": "Nice! What did you do before this?",
+          "bengali": "দারুণ! এর আগে কী করতে?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I worked at a small hotel for about a year. I'm really looking forward to working with you all.",
+          "bengali": "প্রায় এক বছর একটি ছোট হোটেলে কাজ করেছি। আপনাদের সবার সঙ্গে কাজ করার অপেক্ষায় আছি।"
+        },
+        {
+          "speaker": "Hasan:",
+          "english": "Welcome aboard, Arif!",
+          "bengali": "আমাদের দলে স্বাগতম, আরিফ!"
+        },
+        {
+          "speaker": "Ms. Noor:",
+          "english": "Good morning, everyone. I'm Fatima Noor, the Front Office Department Head. Let's go around -- would you like to start?",
+          "bengali": "সুপ্রভাত সবাইকে। আমি ফাতিমা নূর, ফ্রন্ট অফিস বিভাগের প্রধান। সবাই একে একে পরিচয় দিই। তুমি কি শুরু করবে?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Good morning, my name is Arif. I studied hospitality management and worked at a small hotel for about a year.",
+          "bengali": "সুপ্রভাত, আমার নাম আরিফ। আমি হসপিটালিটি ম্যানেজমেন্ট পড়েছি এবং প্রায় এক বছর একটি ছোট হোটেলে কাজ করেছি।"
+        },
+        {
+          "speaker": "Ms. Noor:",
+          "english": "Welcome, Arif. Which team will you be joining?",
+          "bengali": "স্বাগতম, আরিফ। তুমি কোন দলে যোগ দেবে?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I'll be part of the front-office team, reporting to the front-office supervisor. I'm looking forward to contributing to the department.",
+          "bengali": "আমি ফ্রন্ট অফিস দলে থাকব এবং ফ্রন্ট অফিস সুপারভাইজারের অধীনে কাজ করব। বিভাগে অবদান রাখার অপেক্ষায় আছি।"
+        },
+        {
+          "speaker": "Ms. Noor:",
+          "english": "Glad to have you with us.",
+          "bengali": "তুমি আমাদের সঙ্গে যোগ দিচ্ছ বলে আমরা আনন্দিত।"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "lesson_id": "CE-L01-M01-L04",
+      "title": "Talking About Your Job Role and Responsibilities",
+      "bengali_explanation": "বর্তমান দায়িত্ব বোঝাতে present simple ব্যবহার করুন। I'm responsible for + noun/verb-ing; I report to + supervisor; I work with + team. Responsible for greeting সঠিক; responsible for greet ভুল।",
+      "dialogue": [
+        {
+          "speaker": "Priyanka:",
+          "english": "Oh, hi! You're the new front-office trainee, right? I don't think we've officially met -- I'm Priyanka, from Accounts.",
+          "bengali": "ওহ, হ্যালো! তুমি নতুন ফ্রন্ট অফিস প্রশিক্ষণার্থী, তাই তো? মনে হয় আমাদের আনুষ্ঠানিক পরিচয় হয়নি। আমি অ্যাকাউন্টস বিভাগের প্রিয়াঙ্কা।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Hi Priyanka, nice to meet you. Yes, I'm Arif.",
+          "bengali": "হ্যালো প্রিয়াঙ্কা, পরিচয় হয়ে ভালো লাগল। হ্যাঁ, আমি আরিফ।"
+        },
+        {
+          "speaker": "Priyanka:",
+          "english": "So what exactly do you do here?",
+          "bengali": "এখানে তোমার কাজটা ঠিক কী?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I'm responsible for greeting guests and managing check-ins and check-outs.",
+          "bengali": "অতিথিদের অভ্যর্থনা জানানো এবং চেক-ইন ও চেক-আউট পরিচালনা করা আমার দায়িত্ব।"
+        },
+        {
+          "speaker": "Priyanka:",
+          "english": "Sounds busy! Who do you report to?",
+          "bengali": "বেশ ব্যস্ততার কাজ মনে হচ্ছে! তুমি কার অধীনে কাজ করো?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I report to the front-office supervisor, and I work closely with the housekeeping team too.",
+          "bengali": "আমি ফ্রন্ট অফিস সুপারভাইজারের অধীনে কাজ করি এবং হাউসকিপিং দলের সঙ্গেও ঘনিষ্ঠভাবে কাজ করি।"
+        },
+        {
+          "speaker": "Priyanka:",
+          "english": "That makes sense -- you'd need to coordinate with them a lot.",
+          "bengali": "বুঝলাম, তাদের সঙ্গে তোমাকে অনেক সমন্বয় করতে হবে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Exactly. It's only my first day of orientation, but I'm already getting the hang of it.",
+          "bengali": "ঠিক তাই। আজ আমার ওরিয়েন্টেশনের প্রথম দিন, কিন্তু ইতিমধ্যেই কাজের পদ্ধতি বুঝতে শুরু করেছি।"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "lesson_id": "CE-L01-M01-L05",
+      "title": "Building Basic Workplace Confidence",
+      "bengali_explanation": "CF-0002-এর সম্প্রসারিত চার ধাপ: নাম → পটভূমি → বর্তমান ভূমিকা → সমাপ্তি। ৩০–৪৫ সেকেন্ডে স্বাভাবিক গতিতে বলুন। নাম ও পটভূমির পরে এবং শেষ বক্তব্যের আগে ছোট বিরতি দিন।",
+      "dialogue": [
+        {
+          "speaker": "Arif:",
+          "english": "Hi everyone, I'm Arif.",
+          "bengali": "হ্যালো সবাইকে, আমি আরিফ।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I studied hospitality management, and I worked at a small hotel for about a year before this.",
+          "bengali": "আমি হসপিটালিটি ম্যানেজমেন্ট পড়েছি এবং এর আগে প্রায় এক বছর একটি ছোট হোটেলে কাজ করেছি।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I've been interested in hospitality since college, so this really feels like the right next step for me.",
+          "bengali": "কলেজজীবন থেকেই হসপিটালিটি খাতে আমার আগ্রহ রয়েছে, তাই এটি আমার জন্য যথার্থ পরবর্তী পদক্ষেপ বলে মনে হচ্ছে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Starting Monday, I'll be part of the front-office team here.",
+          "bengali": "সোমবার থেকে আমি এখানকার ফ্রন্ট অফিস দলের সদস্য হব।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I'm responsible for greeting guests and managing check-ins and check-outs.",
+          "bengali": "অতিথিদের অভ্যর্থনা জানানো এবং চেক-ইন ও চেক-আউট পরিচালনা করা আমার দায়িত্ব।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I report to the front-office supervisor, and I'll be working closely with housekeeping as well.",
+          "bengali": "আমি ফ্রন্ট অফিস সুপারভাইজারের অধীনে কাজ করি এবং হাউসকিপিং দলের সঙ্গেও ঘনিষ্ঠভাবে কাজ করব।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "It's only been my first day of orientation, but everyone's already been really welcoming.",
+          "bengali": "আজ আমার ওরিয়েন্টেশনের প্রথম দিন হলেও সবাই ইতিমধ্যেই আমাকে আন্তরিকভাবে স্বাগত জানিয়েছেন।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I'm still learning the ropes, but I'm getting more comfortable every day.",
+          "bengali": "আমি এখনও কাজের খুঁটিনাটি শিখছি, তবে প্রতিদিন আরও স্বচ্ছন্দ বোধ করছি।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "I'm looking forward to learning from all of you.",
+          "bengali": "আপনাদের সবার কাছ থেকে শেখার অপেক্ষায় আছি।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "And I'm really looking forward to being part of the team.",
+          "bengali": "এবং এই দলের সদস্য হওয়ার জন্য আমি সত্যিই উৎসুক।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Thank you.",
+          "bengali": "ধন্যবাদ।"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ]
+}
