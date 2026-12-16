@@ -1,0 +1,272 @@
+{
+  "source_blob": "47cc09a9e5f33c0f92526dc49d4ed76ae07d121b",
+  "module_id": "CE-L01-M02",
+  "scope": "Key lesson explanation and complete model dialogue translations; supplementary draft, not full manuscript translation.",
+  "lessons": [
+    {
+      "lesson_id": "CE-L01-M02-L01",
+      "title": "Arriving and Greeting on Day One",
+      "bengali_explanation": "প্রথম কর্মদিবসে অভ্যর্থনা ডেস্কে নিজের নাম ও আসার উদ্দেশ্য সংক্ষেপে বলুন: I'm Arif. I'm here to see Ms. Rahman. Good morning এবং Nice to meet you পেশাদার ও আন্তরিক অভিবাদন। Could you sign in here, please? একটি ভদ্র অনুরোধ। Sign in অর্থ উপস্থিতি নিবন্ধন করা; visitor badge অস্থায়ী পরিচয়চিহ্ন। Welcome aboard অর্থ নতুন দলে স্বাগত, আক্ষরিক অর্থে জাহাজে ওঠা নয়।",
+      "dialogue": [
+        {
+          "speaker": "Meera:",
+          "english": "(hangs up phone, smiles) Good morning! How can I help you?",
+          "bengali": "(ফোন রেখে, হাসিমুখে) সুপ্রভাত! কীভাবে আপনাকে সাহায্য করতে পারি?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Good morning. I'm Arif — I'm starting today. I'm here to see Ms. Rahman.",
+          "bengali": "সুপ্রভাত। আমি আরিফ। আজ থেকে আমার কাজ শুরু। আমি মিস রহমানের সঙ্গে দেখা করতে এসেছি।"
+        },
+        {
+          "speaker": "Meera:",
+          "english": "Oh, welcome, Arif! Let me just call her. Could you sign in here, please?",
+          "bengali": "ওহ, স্বাগতম, আরিফ! আমি তাঁকে ফোন করে জানাচ্ছি। দয়া করে এখানে আপনার উপস্থিতি নথিভুক্ত করবেন?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Sure, no problem.",
+          "bengali": "অবশ্যই, কোনো সমস্যা নেই।"
+        },
+        {
+          "speaker": "Meera:",
+          "english": "Great. Here's your visitor badge — you'll get your proper ID card later today.",
+          "bengali": "চমৎকার। এই নিন আপনার ভিজিটর ব্যাজ। আজ একটু পরে আপনার নির্ধারিত পরিচয়পত্র পাবেন।"
+        },
+        {
+          "speaker": "Tom:",
+          "english": "(passing by, stops) You must be the new guy! I'm Tom, I work with Ms. Rahman's team.",
+          "bengali": "(পাশ দিয়ে যেতে যেতে থেমে) আপনিই নিশ্চয়ই নতুন কর্মী! আমি টম, মিস রহমানের দলের সঙ্গে কাজ করি।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Nice to meet you, Tom. I'm Arif.",
+          "bengali": "পরিচয় হয়ে ভালো লাগল, টম। আমি আরিফ।"
+        },
+        {
+          "speaker": "Tom:",
+          "english": "Nice to meet you too. Welcome aboard — Ms. Rahman's expecting you upstairs.",
+          "bengali": "আপনার সঙ্গেও পরিচয় হয়ে ভালো লাগল। আমাদের দলে স্বাগতম। মিস রহমান ওপরতলায় আপনার অপেক্ষায় আছেন।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Thanks! I'll head up now.",
+          "bengali": "ধন্যবাদ! আমি এখন ওপরতলায় যাচ্ছি।"
+        },
+        {
+          "speaker": "Meera:",
+          "english": "All set — she's on her way down now.",
+          "bengali": "সব ঠিক আছে। তিনি এখন নিচে আসছেন।"
+        },
+        {
+          "speaker": "Tom:",
+          "english": "Good luck today! I'm sure it'll go well.",
+          "bengali": "আজকের জন্য শুভকামনা! আমি নিশ্চিত, সব ভালোই হবে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Thanks, Tom. See you around!",
+          "bengali": "ধন্যবাদ, টম। আবার দেখা হবে!"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "lesson_id": "CE-L01-M02-L02",
+      "title": "Meeting Your Supervisor and Team",
+      "bengali_explanation": "একাধিক সহকর্মীর সঙ্গে পরিচয়ের সময় একই বাক্য বারবার না বলে স্বাভাবিক বৈচিত্র্য আনুন: Nice to meet you / Great to meet you। আগে পরিচয় থাকলে Good to see you again বলুন। This is Arif দিয়ে অন্যের পরিচয় করিয়ে দেওয়া হয়। Let me know if you need anything অর্থ কিছু প্রয়োজন হলে জানাতে বলা; I really appreciate that দিয়ে আন্তরিক কৃতজ্ঞতা প্রকাশ করা যায়।",
+      "dialogue": [
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "Arif, this is the team. Everyone, this is Arif — he's joining us in Operations.",
+          "bengali": "আরিফ, এই হলো আমাদের দল। সবাই শোনো, এ হচ্ছে আরিফ। ও আমাদের অপারেশনস বিভাগে যোগ দিচ্ছে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Hi everyone, nice to meet you all.",
+          "bengali": "হ্যালো সবাইকে, আপনাদের সবার সঙ্গে পরিচয় হয়ে ভালো লাগল।"
+        },
+        {
+          "speaker": "Priya:",
+          "english": "Hi Arif! I'm Priya, I sit right next to you.",
+          "bengali": "হ্যালো আরিফ! আমি প্রিয়া, তোমার ঠিক পাশের ডেস্কে বসি।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Great to meet you, Priya.",
+          "bengali": "পরিচয় হয়ে খুব ভালো লাগল, প্রিয়া।"
+        },
+        {
+          "speaker": "Tom:",
+          "english": "We actually already met downstairs!",
+          "bengali": "আসলে নিচে আমাদের আগেই দেখা হয়েছে!"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "We did — good to see you again, Tom.",
+          "bengali": "হ্যাঁ, হয়েছে। আবার দেখা হয়ে ভালো লাগল, টম।"
+        },
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "And this is Faisal, our team lead.",
+          "bengali": "আর ইনি ফয়সাল, আমাদের দলের প্রধান।"
+        },
+        {
+          "speaker": "Faisal:",
+          "english": "Welcome, Arif. Let me know if you need anything at all.",
+          "bengali": "স্বাগতম, আরিফ। কোনো কিছুর প্রয়োজন হলে আমাকে জানিয়ো।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Thank you, I really appreciate that.",
+          "bengali": "ধন্যবাদ, আপনার এই সহযোগিতার জন্য আমি সত্যিই কৃতজ্ঞ।"
+        },
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "Alright — let's get you settled in at your desk.",
+          "bengali": "ঠিক আছে, চলো তোমাকে তোমার ডেস্কে বসিয়ে সব গুছিয়ে দিই।"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "lesson_id": "CE-L01-M02-L03",
+      "title": "Receiving Instructions and Understanding Routines",
+      "bengali_explanation": "নির্দেশ শোনার সময় তিনটি বিষয় ধরুন: কী করতে হবে (action), কোন বিষয় নিয়ে করতে হবে (object), কখন শেষ করতে হবে (deadline)। Got it দিয়ে বোঝার কথা জানান এবং নিজের ভাষায় নির্দেশটি পুনরাবৃত্তি করুন। First, then ক্রম বোঝায়; before lunch শেষ সময় নির্দেশ করে। Flag it অর্থ সমস্যা চিহ্নিত করে কর্তৃপক্ষের নজরে আনা; নিজে সমাধান করা নয়। If I see anything unusual, I'll message you গঠনে if + present simple এবং will + মূল ক্রিয়া ব্যবহার করে সম্ভাব্য পরিস্থিতির প্রতিক্রিয়া জানানো হয়েছে।",
+      "dialogue": [
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "So, mornings here — we usually check email first, then there's a quick team huddle at 9:30. Nothing formal, just five minutes.",
+          "bengali": "এখানে সকালে আমরা সাধারণত প্রথমে ইমেইল দেখি, তারপর সাড়ে নয়টায় দলের একটি সংক্ষিপ্ত বৈঠক হয়। আনুষ্ঠানিক কিছু নয়, মাত্র পাঁচ মিনিট।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Got it — check email, then a short huddle at 9:30.",
+          "bengali": "বুঝেছি। প্রথমে ইমেইল দেখতে হবে, তারপর সাড়ে নয়টায় ছোট একটি বৈঠক।"
+        },
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "Exactly. Now, for today — could you set up your email signature, and then Priya's going to send you the client list to look through before lunch?",
+          "bengali": "ঠিক তাই। এবার আজকের কাজের কথা বলি। তুমি কি তোমার ইমেইল সিগনেচার সেট করে নিতে পারবে? তারপর প্রিয়া তোমাকে ক্লায়েন্টদের তালিকা পাঠাবে, দুপুরের খাবারের আগে সেটা দেখে নেবে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Okay, so email signature first, and then I'll go through the client list Priya sends — before lunch.",
+          "bengali": "ঠিক আছে। প্রথমে ইমেইল সিগনেচার সেট করব, তারপর প্রিয়ার পাঠানো ক্লায়েন্টদের তালিকাটি দুপুরের খাবারের আগে ভালো করে দেখে নেব।"
+        },
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "Perfect. Oh, and one more thing — if anything on the list looks off, just flag it, don't try to fix it yourself yet.",
+          "bengali": "চমৎকার। ওহ, আর একটা কথা। তালিকায় কোনো কিছু অস্বাভাবিক মনে হলে শুধু বিষয়টি নজরে আনবে, এখনই নিজে ঠিক করার চেষ্টা করবে না।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Sorry, just to check — when you say \"flag it,\" do you mean tell you, or note it somewhere?",
+          "bengali": "দুঃখিত, একটু নিশ্চিত হতে চাই। আপনি যখন ‘flag it’ বলছেন, তখন কি আপনাকে জানাতে বলছেন, নাকি কোথাও নোট করে রাখতে বলছেন?"
+        },
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "Good question — just message me directly if you spot anything.",
+          "bengali": "ভালো প্রশ্ন। কোনো কিছু চোখে পড়লে সরাসরি আমাকে মেসেজ করবে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Got it, I'll message you directly if I see anything unusual.",
+          "bengali": "বুঝেছি। অস্বাভাবিক কিছু দেখলে সরাসরি আপনাকে মেসেজ করব।"
+        },
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "Perfect, you've got it.",
+          "bengali": "চমৎকার, তুমি ঠিক বুঝেছ।"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "lesson_id": "CE-L01-M02-L04",
+      "title": "Finding Your Way and Asking Where Things Are",
+      "bengali_explanation": "ভদ্রভাবে অবস্থান জানতে Could you tell me where the washroom is? বলুন। Indirect question-এ subject + verb ক্রম থাকে: where the washroom is (where is the washroom নয়)। Go straight, on your left, just past এবং right before নির্দেশনা বোঝার গুরুত্বপূর্ণ অভিব্যক্তি। শুনে মূল দিকনির্দেশ নিজের ভাষায় পুনরাবৃত্তি করলে ভুল কমে।",
+      "dialogue": [
+        {
+          "speaker": "Arif:",
+          "english": "Priya, sorry to bother you — could you tell me where the washroom is?",
+          "bengali": "প্রিয়া, বিরক্ত করার জন্য দুঃখিত। ওয়াশরুমটা কোথায়, বলতে পারবে?"
+        },
+        {
+          "speaker": "Priya:",
+          "english": "Of course! Go straight down this hallway, and it's on your left, just past the printer.",
+          "bengali": "অবশ্যই! এই করিডর ধরে সোজা যাও। প্রিন্টারটা পেরোলেই বাঁ দিকে পাবে।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Down the hallway, past the printer, on the left — got it. And where's the printer, exactly?",
+          "bengali": "করিডর ধরে, প্রিন্টার পেরিয়ে, বাঁ দিকে—বুঝেছি। আর প্রিন্টারটা ঠিক কোথায়?"
+        },
+        {
+          "speaker": "Priya:",
+          "english": "Right before the washroom — you can't miss it, it's the big grey one.",
+          "bengali": "ওয়াশরুমের ঠিক আগে। চোখ এড়াবে না, ওটা বড় ধূসর রঙের প্রিন্টার।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Perfect, thank you so much.",
+          "bengali": "চমৎকার, অনেক ধন্যবাদ।"
+        },
+        {
+          "speaker": "Priya:",
+          "english": "No problem at all!",
+          "bengali": "একদমই সমস্যা নেই!"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "lesson_id": "CE-L01-M02-L05",
+      "title": "Ending Your First Day Professionally",
+      "bengali_explanation": "প্রথম দিন শেষে ছোট, ইতিবাচক বিদায় জানান; অভিজ্ঞতা সম্পর্কে প্রশ্ন করলে সংক্ষেপে সৎ উত্তর দিন। How was your first day? সমাপ্ত দিনের অভিজ্ঞতা জানতে past simple ব্যবহার করেছে। A lot to take in অর্থ অনেক নতুন তথ্য বুঝে নেওয়া। I'll see you at 9 দিয়ে পরের দিনের সময় নিশ্চিত করা হয়; Have a good evening ও You too দিয়ে সৌজন্য বজায় রাখুন।",
+      "dialogue": [
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "Heading out? How was your first day?",
+          "bengali": "বের হচ্ছ? প্রথম দিনটা কেমন কাটল?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Really good, thank you — a lot to take in, but I enjoyed it.",
+          "bengali": "খুব ভালো, ধন্যবাদ। অনেক নতুন কিছু একসঙ্গে বুঝে নিতে হয়েছে, তবে ভালো লেগেছে।"
+        },
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "Glad to hear it. Same time tomorrow, 9 o'clock?",
+          "bengali": "শুনে ভালো লাগল। কালও একই সময়ে, সকাল নয়টায়?"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Perfect, I'll see you at 9.",
+          "bengali": "ঠিক আছে, নয়টায় দেখা হবে।"
+        },
+        {
+          "speaker": "Ms. Rahman:",
+          "english": "Great. Have a good evening, Arif.",
+          "bengali": "চমৎকার। তোমার সন্ধ্যাটা ভালো কাটুক, আরিফ।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Thanks, you too. See you tomorrow!",
+          "bengali": "ধন্যবাদ, আপনারও। কাল দেখা হবে!"
+        },
+        {
+          "speaker": "Priya:",
+          "english": "Bye, Arif! Good first day.",
+          "bengali": "বিদায়, আরিফ! প্রথম দিনটা ভালোই গেল।"
+        },
+        {
+          "speaker": "Arif:",
+          "english": "Thanks, Priya — see you tomorrow.",
+          "bengali": "ধন্যবাদ, প্রিয়া। কাল দেখা হবে।"
+        }
+      ],
+      "review_status": "draft"
+    }
+  ]
+}
